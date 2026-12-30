@@ -1,0 +1,53 @@
+{
+  "name": "shadow_numbers",
+  "author": "yourbusketisnowvorms",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {
+    "@rebble/clay": "^1.1.0"
+  },
+  "pebble": {
+    "displayName": "Shadow Numbers",
+    "uuid": "59449cf6-21e2-4143-add5-f41579852bf6",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "gabbro"
+    ],
+    "capabilities": [
+      "configurable"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "usesPermissions": [
+      "Location"
+    ],
+    "messageKeys": [
+      "DigitStyle",
+      "ShadowStyle",
+      "ShadowScale",
+      "WallShadows",
+      "BackgroundColor",
+      "ShadowColor",
+      "MonolithTopColor",
+      "WallLitColor",
+      "WallShadowColor",
+      "AccentColor",
+      "RimTicksStyle",
+      "ShowBodyDot",
+      "SolarLightingMode",
+      "TimeMode",
+      "LeadingZero",
+      "DateDisplay",
+      "LocationLat",
+      "LocationLon"
+    ],
+    "resources": {
+      "media": []
+    }
+  }
+}
